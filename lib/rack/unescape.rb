@@ -5,7 +5,7 @@ require 'cgi/escape'
 
 module Rack
   module Unescape # :nodoc:
-    private
+    module_function
 
     def unescape(s, encoding = Encoding::UTF_8)
       return URI.decode_www_form_component(s, encoding) unless s.instance_of?(String) && s.encoding.ascii_compatible?
