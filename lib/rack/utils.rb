@@ -71,11 +71,6 @@ module Rack
     # target encoding of the string returned, and it defaults to UTF-8
     module_function :unescape
 
-    # @!method self.unescape(s, encoding = Encoding::UTF_8)
-    #   Unescapes a URI escaped string with +encoding+. +encoding+ will be the
-    #   target encoding of the string returned, and it defaults to UTF-8
-
-    ##
     class << self
       attr_accessor :multipart_total_part_limit
 
